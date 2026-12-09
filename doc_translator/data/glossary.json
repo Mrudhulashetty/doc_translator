@@ -1,0 +1,27 @@
+[
+ {
+  "term": "PAN",
+  "mode": "keep",
+  "replacements": {}
+ },
+ {
+  "term": "UPI",
+  "mode": "keep",
+  "replacements": {}
+ },
+ {
+  "term": "GST",
+  "mode": "keep",
+  "replacements": {}
+ },
+ {
+  "term": "IFSC",
+  "mode": "keep",
+  "replacements": {}
+ },
+ {
+  "term": "Aadhaar",
+  "mode": "keep",
+  "replacements": {}
+ }
+]

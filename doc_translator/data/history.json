@@ -1,0 +1,853 @@
+[
+ {
+  "src": "en",
+  "tgt": "hi",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "विद्यालय Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "नमस्ते छात्र. स्वागत to विद्यालय. कृपया write your नाम, पता and फ़ोन on the आवेदन form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the अस्पताल desk. धन्यवाद.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 54.8,
+  "id": "00b2eda8",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-11-29T07:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "te",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "పాఠశాల Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "నమస్కారం విద్యార్థి. స్వాగతం to పాఠశాల. దయచేసి write your పేరు, చిరునామా and ఫోన్ on the దరఖాస్తు form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the ఆసుపత్రి desk. ధన్యవాదాలు.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 56.7,
+  "id": "5f6c9d56",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-11-26T15:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "ta",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "பள்ளி Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "வணக்கம் மாணவர். வரவேற்பு to பள்ளி. தயவுசெய்து write your பெயர், முகவரி and தொலைபேசி on the விண்ணப்பம் form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the மருத்துவமனை desk. நன்றி.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 54.6,
+  "id": "b902462f",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-12-08T09:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "kn",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "ಶಾಲೆ Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "ನಮಸ್ಕಾರ ವಿದ್ಯಾರ್ಥಿ. ಸ್ವಾಗತ to ಶಾಲೆ. ದಯವಿಟ್ಟು write your ಹೆಸರು, ವಿಳಾಸ and ಫೋನ್ on the ಅರ್ಜಿ form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the ಆಸ್ಪತ್ರೆ desk. ಧನ್ಯವಾದಗಳು.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 52.5,
+  "id": "29ed6350",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-11-22T08:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "ml",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "സ്കൂൾ Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "നമസ്കാരം വിദ്യാർത്ഥി. സ്വാഗതം to സ്കൂൾ. ദയവായി write your പേര്, വിലാസം and ഫോൺ on the അപേക്ഷ form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the ആശുപത്രി desk. നന്ദി.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": [
+     "Mostly untranslated (39% in target script)"
+    ]
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 51.9,
+  "id": "b6edb237",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-11-27T17:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "bn",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "বিদ্যালয় Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "নমস্কার ছাত্র. স্বাগতম to বিদ্যালয়. অনুগ্রহ করে write your নাম, ঠিকানা and ফোন on the আবেদন form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the হাসপাতাল desk. ধন্যবাদ.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 57.8,
+  "id": "ed8aece3",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-12-07T19:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "mr",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "शाळा Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "नमस्कार विद्यार्थी. स्वागत to शाळा. कृपया write your नाव, पत्ता and फोन on the अर्ज form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the रुग्णालय desk. धन्यवाद.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 50.0,
+  "id": "ff0ba9cb",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-12-03T10:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "gu",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "શાળા Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "નમસ્તે વિદ્યાર્થી. સ્વાગત to શાળા. કૃપા કરીને write your નામ, સરનામું and ફોન on the અરજી form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the હોસ્પિટલ desk. આભાર.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": [
+     "Mostly untranslated (38% in target script)"
+    ]
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 48.9,
+  "id": "b1e73d90",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-12-06T22:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "pa",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "ਸਕੂਲ Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਵਿਦਿਆਰਥੀ. ਜੀ ਆਇਆਂ ਨੂੰ to ਸਕੂਲ. ਕਿਰਪਾ ਕਰਕੇ write your ਨਾਮ, ਪਤਾ and ਫ਼ੋਨ on the ਅਰਜ਼ੀ form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the ਹਸਪਤਾਲ desk. ਧੰਨਵਾਦ.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": [
+     "Mostly untranslated (38% in target script)"
+    ]
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 49.3,
+  "id": "32560300",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-11-26T09:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "hi",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "विद्यालय Notice",
+    "style": "heading",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "नमस्ते छात्र. स्वागत to विद्यालय. कृपया write your नाम, पता and फ़ोन on the आवेदन form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the अस्पताल desk. धन्यवाद.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 54.8,
+  "id": "d3494f23",
+  "filename": "sample_en_notice.docx",
+  "created_at": "2026-12-02T09:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "ta",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "பள்ளி Notice",
+    "style": "heading",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "வணக்கம் மாணவர். வரவேற்பு to பள்ளி. தயவுசெய்து write your பெயர், முகவரி and தொலைபேசி on the விண்ணப்பம் form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the மருத்துவமனை desk. நன்றி.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 54.6,
+  "id": "40943b8b",
+  "filename": "sample_en_notice.docx",
+  "created_at": "2026-11-21T22:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "te",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "పాఠశాల Notice",
+    "style": "heading",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "నమస్కారం విద్యార్థి. స్వాగతం to పాఠశాల. దయచేసి write your పేరు, చిరునామా and ఫోన్ on the దరఖాస్తు form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the ఆసుపత్రి desk. ధన్యవాదాలు.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 56.7,
+  "id": "ecb6f119",
+  "filename": "sample_en_notice.docx",
+  "created_at": "2026-12-07T17:54:17"
+ },
+ {
+  "src": "hi",
+  "tgt": "en",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "नमस्ते छात्र। विद्यालय में आपका स्वागत है।",
+    "translated": "hello student। school में आपका welcome है।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "कृपया अपना नाम, पता और तारीख लिखें। धन्यवाद।",
+    "translated": "please अपना name, address और date लिखें। thank you।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 15,
+  "quality": 73.0,
+  "id": "51de4103",
+  "filename": "sample_hi_notice.txt",
+  "created_at": "2026-12-06T04:54:17"
+ },
+ {
+  "src": "hi",
+  "tgt": "te",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "नमस्ते छात्र। विद्यालय में आपका स्वागत है।",
+    "translated": "నమస్కారం విద్యార్థి। పాఠశాల में आपका స్వాగతం है।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "कृपया अपना नाम, पता और तारीख लिखें। धन्यवाद।",
+    "translated": "దయచేసి अपना పేరు, చిరునామా और తేదీ लिखें। ధన్యవాదాలు।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 15,
+  "quality": 76.0,
+  "id": "ed8901e3",
+  "filename": "sample_hi_notice.txt",
+  "created_at": "2026-11-18T15:54:17"
+ },
+ {
+  "src": "hi",
+  "tgt": "mr",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "नमस्ते छात्र। विद्यालय में आपका स्वागत है।",
+    "translated": "नमस्कार विद्यार्थी। शाळा में आपका स्वागत है।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "कृपया अपना नाम, पता और तारीख लिखें। धन्यवाद।",
+    "translated": "कृपया अपना नाव, पत्ता और तारीख लिखें। धन्यवाद।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 15,
+  "quality": 100.0,
+  "id": "f9940419",
+  "filename": "sample_hi_notice.txt",
+  "created_at": "2026-11-21T10:54:17"
+ },
+ {
+  "src": "hi",
+  "tgt": "ta",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "नमस्ते छात्र। विद्यालय में आपका स्वागत है।",
+    "translated": "வணக்கம் மாணவர்। பள்ளி में आपका வரவேற்பு है।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "कृपया अपना नाम, पता और तारीख लिखें। धन्यवाद।",
+    "translated": "தயவுசெய்து अपना பெயர், முகவரி और தேதி लिखें। நன்றி।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 15,
+  "quality": 73.7,
+  "id": "cc27ff18",
+  "filename": "sample_hi_notice.txt",
+  "created_at": "2026-11-20T17:54:17"
+ },
+ {
+  "src": "te",
+  "tgt": "en",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "నమస్కారం విద్యార్థి. పాఠశాల స్వాగతం.",
+    "translated": "hello student. school welcome.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "దయచేసి మీ పేరు, చిరునామా, తేదీ రాయండి. ధన్యవాదాలు.",
+    "translated": "please మీ name, address, date రాయండి. thank you.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 11,
+  "quality": 89.2,
+  "id": "805f5cf7",
+  "filename": "sample_te_notice.txt",
+  "created_at": "2026-11-27T10:54:17"
+ },
+ {
+  "src": "te",
+  "tgt": "hi",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "నమస్కారం విద్యార్థి. పాఠశాల స్వాగతం.",
+    "translated": "नमस्ते छात्र. विद्यालय स्वागत.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "దయచేసి మీ పేరు, చిరునామా, తేదీ రాయండి. ధన్యవాదాలు.",
+    "translated": "कृपया మీ नाम, पता, तारीख రాయండి. धन्यवाद.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 11,
+  "quality": 87.1,
+  "id": "7e0c5168",
+  "filename": "sample_te_notice.txt",
+  "created_at": "2026-12-02T10:54:17"
+ },
+ {
+  "src": "te",
+  "tgt": "kn",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "నమస్కారం విద్యార్థి. పాఠశాల స్వాగతం.",
+    "translated": "ನಮಸ್ಕಾರ ವಿದ್ಯಾರ್ಥಿ. ಶಾಲೆ ಸ್ವಾಗತ.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "దయచేసి మీ పేరు, చిరునామా, తేదీ రాయండి. ధన్యవాదాలు.",
+    "translated": "ದಯವಿಟ್ಟು మీ ಹೆಸರು, ವಿಳಾಸ, ದಿನಾಂಕ రాయండి. ಧನ್ಯವಾದಗಳು.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 11,
+  "quality": 90.5,
+  "id": "e828d55d",
+  "filename": "sample_te_notice.txt",
+  "created_at": "2026-11-22T07:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "or",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "School Notice",
+    "style": "normal",
+    "failed": true,
+    "error": "Mock demo engine has no vocabulary for Odia. Use a real engine (Settings) for this language.",
+    "flags": [
+     "Translation failed: Mock demo engine has no vocabulary for Odia. Use a real engine (Settings) for this language."
+    ]
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "style": "normal",
+    "failed": true,
+    "error": "Mock demo engine has no vocabulary for Odia. Use a real engine (Settings) for this language.",
+    "flags": [
+     "Translation failed: Mock demo engine has no vocabulary for Odia. Use a real engine (Settings) for this language."
+    ]
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the hospital desk. Thank you.",
+    "style": "normal",
+    "failed": true,
+    "error": "Mock demo engine has no vocabulary for Odia. Use a real engine (Settings) for this language.",
+    "flags": [
+     "Translation failed: Mock demo engine has no vocabulary for Odia. Use a real engine (Settings) for this language."
+    ]
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 0,
+  "failures": 3,
+  "words": 26,
+  "quality": 0.0,
+  "id": "7c30d400",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-11-29T22:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "ur",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "School Notice",
+    "style": "normal",
+    "failed": true,
+    "error": "Mock demo engine has no vocabulary for Urdu. Use a real engine (Settings) for this language.",
+    "flags": [
+     "Translation failed: Mock demo engine has no vocabulary for Urdu. Use a real engine (Settings) for this language."
+    ]
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "style": "normal",
+    "failed": true,
+    "error": "Mock demo engine has no vocabulary for Urdu. Use a real engine (Settings) for this language.",
+    "flags": [
+     "Translation failed: Mock demo engine has no vocabulary for Urdu. Use a real engine (Settings) for this language."
+    ]
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the hospital desk. Thank you.",
+    "style": "normal",
+    "failed": true,
+    "error": "Mock demo engine has no vocabulary for Urdu. Use a real engine (Settings) for this language.",
+    "flags": [
+     "Translation failed: Mock demo engine has no vocabulary for Urdu. Use a real engine (Settings) for this language."
+    ]
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 0,
+  "failures": 3,
+  "words": 26,
+  "quality": 0.0,
+  "id": "4b6e2391",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-12-04T18:54:17"
+ },
+ {
+  "src": "en",
+  "tgt": "hi",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "School Notice",
+    "translated": "विद्यालय Notice",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Hello student. Welcome to school. Please write your name, address and phone on the application form.",
+    "translated": "नमस्ते छात्र. स्वागत to विद्यालय. कृपया write your नाम, पता and फ़ोन on the आवेदन form.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "Show Aadhaar at the hospital desk. Thank you.",
+    "translated": "Show Aadhaar at the अस्पताल desk. धन्यवाद.",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 3,
+  "memory_hits": 3,
+  "failures": 0,
+  "words": 26,
+  "quality": 54.8,
+  "id": "0bb052f9",
+  "filename": "sample_en_notice.txt",
+  "created_at": "2026-12-05T17:54:17"
+ },
+ {
+  "src": "hi",
+  "tgt": "en",
+  "engine": "mock",
+  "paragraphs": [
+   {
+    "original": "नमस्ते छात्र। विद्यालय में आपका स्वागत है।",
+    "translated": "hello student। school में आपका welcome है।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   },
+   {
+    "original": "कृपया अपना नाम, पता और तारीख लिखें। धन्यवाद।",
+    "translated": "please अपना name, address और date लिखें। thank you।",
+    "style": "normal",
+    "failed": false,
+    "error": "",
+    "flags": []
+   }
+  ],
+  "segments": 2,
+  "memory_hits": 2,
+  "failures": 0,
+  "words": 15,
+  "quality": 73.0,
+  "id": "28159af3",
+  "filename": "sample_hi_notice.txt",
+  "created_at": "2026-11-29T18:54:17"
+ }
+]

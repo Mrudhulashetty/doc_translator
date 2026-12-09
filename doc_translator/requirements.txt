@@ -1,0 +1,7 @@
+streamlit>=1.35
+matplotlib>=3.7
+pandas>=2.0
+pypdf>=4.0
+# Optional real engines (Settings page):
+# deep-translator
+# anthropic
